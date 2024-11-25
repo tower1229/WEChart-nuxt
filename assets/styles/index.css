@@ -1,0 +1,208 @@
+/* reset */
+svg {
+  display: inline;
+}
+
+body {
+  @apply bg-color-body font-primary text-sm text-color2 leading-5 break-words;
+}
+
+::-webkit-scrollbar {
+  @apply h-1 w-1;
+
+  background: none;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-color-scrollbar rounded h-1 w-1;
+}
+
+::-webkit-scrollbar-track {
+  background: none;
+}
+
+/* thin scrollbar */
+.thin-scroll::-webkit-scrollbar {
+  height: 0;
+}
+
+/* hide scrollbar */
+.hide-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* hover scrollbar */
+.hover-scroll::-webkit-scrollbar {
+  height: 2px;
+}
+
+.hover-scroll::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 0;
+}
+
+.hover-scroll:hover::-webkit-scrollbar-thumb {
+  @apply bg-primary;
+}
+
+.n-config-provider {
+  @apply lg:flex lg:flex-col lg:h-[100vh];
+}
+/* for firefox */
+html {
+  * {
+    scrollbar-color: var(--u-color-scrollbar) transparent;
+    scrollbar-width: thin;
+  }
+}
+
+.thin-scroll {
+  scrollbar-width: none !important;
+}
+.hide-scroll {
+  scrollbar-width: none !important;
+}
+
+/* home page */
+.homePage {
+  @apply flex-1 overflow-hidden lg:pr-[344px];
+}
+
+.homePage.hideRightPannel {
+  @apply lg: pr-0;
+}
+
+.homePage .leftPanelStatic {
+  width: 284px;
+  @apply <lg:hidden;
+}
+
+.homePage .rightPanelStatic {
+  width: 344px;
+  @apply <lg:w-auto !<lg:static;
+}
+
+.homePage .rightPanelStaticClose {
+  width: 44px;
+}
+
+.homePage .panelExpand {
+  width: calc(100vw - 328px);
+  @apply <lg:w-auto;
+}
+
+/* custom */
+.selectTransparent .n-base-selection__border,
+.selectTransparent .n-base-selection__state-border {
+  display: none;
+}
+
+.selectTransparent .n-base-selection-label {
+  background-color: transparent;
+}
+
+@keyframes number-pulse {
+  0% {
+    width: 0;
+    opacity: 0.7;
+  }
+
+  60% {
+    width: 100%;
+    opacity: 0;
+  }
+
+  100% {
+    width: 100%;
+    opacity: 0;
+  }
+}
+
+/* numberPulse */
+.numberPulse {
+  animation: number-pulse 1s ease-out;
+}
+
+/* transparentTable */
+.transparentTable .n-data-table-th,
+.transparentTable .n-data-table-thead {
+  background-color: transparent;
+}
+
+/* specialTable */
+.specialTable.n-data-table .n-data-table-tr {
+  background-color: var(--n-merged-td-color-hover);
+}
+
+/* tinyTable */
+.tinyTable.n-data-table {
+  @apply border-color-border border-b-1 pb-2;
+}
+
+.tinyTable.n-data-table .n-data-table-td {
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+.tinyTable.n-data-table .n-data-table-th {
+  border-bottom: 0;
+}
+
+.tinyTable.n-data-table .n-data-table-td.n-data-table-td--last-row {
+  border-bottom: 0;
+}
+
+/* tableHiLightRow */
+.n-data-table .tableHiLightRow > .n-data-table-td {
+  background-color: var(--n-merged-td-color-hover);
+}
+
+/* fullscreenTradingView */
+.fullscreenTradingView {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100vw !important;
+  height: 100vh !important;
+}
+
+/* icons */
+.nuxt-icon {
+  display: inline-block;
+}
+.nuxt-icon svg {
+  width: 100% !important;
+  height: 100% !important;
+  margin-bottom: 0 !important;
+  vertical-align: top !important;
+}
+
+/* mobile fix */
+.mobileFixTableHeihgt .n-data-table-wrapper > .n-data-table-base-table {
+  @apply !<lg:block;
+}
+
+.nuxt-icon.noFillSvg svg {
+  @apply !fill-none;
+}
+
+/* wechart-embed */
+#wechart-embed {
+  position: relative;
+  width: 100%;
+  padding-bottom: 100%;
+}
+@media (min-width: 1400px) {
+  #wechart-embed {
+    padding-bottom: 65%;
+  }
+}
+#wechart-embed iframe {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  border: 0;
+}

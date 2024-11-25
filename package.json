@@ -1,0 +1,46 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "build:dev": "nuxt build --dotenv .env.dev",
+    "build:release": "nuxt build --dotenv .env.release",
+    "build:prod": "nuxt build --dotenv .env.prod",
+    "check": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "0.4.9",
+    "@vueuse/core": "^9.13.0",
+    "@web3modal/sign-html": "2.4.2",
+    "@sentry/vue": "^7.54.0",
+    "axios": "^1.2.1",
+    "big.js": "^6.2.1",
+    "dayjs": "^1.11.1",
+    "ethers": "^5.5.4",
+    "inflected": "^2.1.0",
+    "nuxt-icons": "^3.2.1",
+    "pinia": "^2.0.35",
+    "qs": "6.11.2",
+    "vue3-marquee": "3.1.2",
+    "vuedraggable": "^4.1.0",
+    "zstddec": "0.0.2"
+  },
+  "devDependencies": {
+    "@css-render/vue3-ssr": "^0.15.12",
+    "@nuxt/devtools": "0.6.6",
+    "@types/big.js": "^6.1.6",
+    "@types/inflected": "1.1.29",
+    "@types/node": "^18",
+    "dayjs-nuxt": "^1.1.0",
+    "naive-ui": "^2.34.4",
+    "nuxt": "^3.6.1",
+    "nuxt-windicss": "^2.6.1",
+    "@types/qs": "6.9.7",
+    "typescript": "^4.9.4",
+    "vue-tsc": "^0.40.13"
+  }
+}

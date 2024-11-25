@@ -1,0 +1,7 @@
+.u-transaction-waiting-bar {
+  @apply bg-primary h-0.5 top-0 right-0 left-0 absolute;
+
+  transform-origin: left;
+  transition: transform 1s linear;
+  will-change: transform;
+}
