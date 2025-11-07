@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@css-render/vue3-ssr": "^0.15.12",
-    "@nuxt/devtools": "0.6.6",
+    "@nuxt/devtools": "2.6.4",
     "@types/big.js": "^6.1.6",
     "@types/inflected": "1.1.29",
     "@types/node": "^18",
